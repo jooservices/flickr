@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 PHP 8.5+, framework-agnostic Flickr SDK built on [`jooservices/client:^4.0`](https://github.com/jooservices/client) and
-[`jooservices/dto:^3.0`](https://github.com/jooservices/dto). Current release is **4.1.0**. Complete 224-method REST registry, OAuth 1.0a,
+[`jooservices/dto:^3.0 || ^4.0`](https://github.com/jooservices/dto). Current release is **4.1.0**. Complete 224-method REST registry, OAuth 1.0a,
 multipart upload/replace with ticket polling, PSR-16 response caching, deterministic fakes — **no backward
 compatibility with v2**.
 
@@ -22,7 +22,7 @@ composer require jooservices/flickr:^4.0
 ```
 
 Runtime requirements are installed automatically: `jooservices/client` (PSR-18 HTTP, TLS/timeouts/retries),
-`jooservices/dto`, `nyholm/psr7`. `ext-curl` powers client v4's default transport; you may inject any supported
+`jooservices/dto`, `nyholm/psr7`. DTO v4 also requires PHP `mbstring`. `ext-curl` powers client v4's default transport; you may inject any supported
 client v4 transport instead.
 
 ## Quick start

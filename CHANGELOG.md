@@ -21,6 +21,7 @@ All notable changes are documented here. Format follows
 
 ### Changed
 
+- Accept `jooservices/dto` v4 alongside v3 for typed Flickr data, with `mbstring` enabled in the Docker toolchain. The public SDK API stays the same.
 - Sonar quality-gate completion is required in CI, including bot changes.
 - PR commit checks enforce author/committer identity and validate merge subjects.
 - Add Faker-backed security regressions and generator drift tests; remove the two PHPStan argument ignores by accurately typing validated input boundaries.
