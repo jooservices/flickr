@@ -5,6 +5,10 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+### Security
+
+- Update the development lockfile to clear 2 Composer security advisories in `symfony/cache`. Package constraints are unchanged.
+
 ### Removed
 
 - Remove obsolete rebuild planning docs (`knowledge.md`, `plan.md`, `implementation.md`) and the temporary `docs/audit-remediation.md` note; contributors use README and AGENTS.md.
